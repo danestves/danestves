@@ -1,7 +1,6 @@
 ### Hi there 👋
 
 [![Twitter](https://img.shields.io/twitter/follow/danestves?style=social)](https://twitter.com/danestves)
-[![YouTube](https://img.shields.io/youtube/channel/subscribers/UC6YYVDKZC3mu1iB8IOCFqcw?style=social)](https://youtube.com/danesteves?sub_confirmation=1)
 [![GitHub](https://img.shields.io/github/followers/danestves?style=social)](https://github.com/danestves)
 
 - 🔭 I’m currently working as a Senior Frontend Engineer
